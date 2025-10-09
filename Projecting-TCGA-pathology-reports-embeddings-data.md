@@ -35,7 +35,8 @@ The metadata is a simple 4 column table with the row number, cancer_type, patien
 
 ## Projecting
 The tensorflow projector is an interactive application at https://projector.tensorflow.org and provides basic dimensionality reduction via PCA, TSNE, and UMAP. The configuration of a projection is performed by keeping the specification of sources listed appropriately and hosted as a JSON file, as in 
-```javascript{
+```javascript
+{
   "embeddings": [
     {
       "tensorName": "tcgaPathEmbeddings_9523",
