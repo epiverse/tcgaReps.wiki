@@ -55,5 +55,5 @@ https://projector.tensorflow.org/?config = https://gist.githubusercontent.com/jo
 ```
 ... can now be used to distribute the config of this projection of TCGA Pathology reports. For convenience, this was mapped to a URL shortener , https://bit.ly/tcgaReps and a QR code: 
 
-<img src="https://epiverse.github.io/cli/bit.ly_tcgaReps.png" width=128 height=128>
+<img src="https://epiverse.github.io/cli/bit.ly_tcgaReps.png" width=512 height=512>
 
