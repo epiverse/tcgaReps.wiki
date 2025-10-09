@@ -31,4 +31,7 @@ vec = cli.tsv2vec(tsv)
 
 ## Get the Metadata
 
-The metadata is a simple 4 column table with the row number, cancer_type, patient, and full cancer_name. That file is kept and maintained at https://gist.githubusercontent.com/jonasalmeida/83ebc7506bf52f60d50384f028715b47/raw/14bf85d905403a7ce37cfc5554218ce1eaa37f7d/cancer_type_name_meta.tsv .
+The metadata is a simple 4 column table with the row number, cancer_type, patient, and full cancer_name. That file is kept and maintained at https://gist.githubusercontent.com/jonasalmeida/83ebc7506bf52f60d50384f028715b47/raw/14bf85d905403a7ce37cfc5554218ce1eaa37f7d/cancer_type_name_meta.tsv . If additional metadata is needed, it would just have to be packed as additional columns in this table, or be provided as individual tables to the projector.
+
+## Projecting
+
