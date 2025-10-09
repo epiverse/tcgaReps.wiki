@@ -16,5 +16,6 @@ url = "https://raw.githubusercontent.com/epiverse/tcgaReps/refs/heads/main/embed
 
 
 ```javascript
-tsv = await (await fetch(url)).text()
+tsv = await (await fetch(url)).text();
+vec = cli.tsv2vec(tsv)
 ```
