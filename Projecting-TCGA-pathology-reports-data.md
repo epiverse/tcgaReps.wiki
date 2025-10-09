@@ -12,7 +12,9 @@ for simplicity ...
 url = "https://raw.githubusercontent.com/epiverse/tcgaReps/refs/heads/main/embeddings_9523.tsv"
 ```
 
-... reading embeddings from that location
+... reading that tsv file with the embeddings as a numerical 9,523 column array, each element a
+
+
 ```javascript
 tsv = await (await fetch(url)).text()
 ```
