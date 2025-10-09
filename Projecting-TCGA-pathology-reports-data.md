@@ -1,5 +1,18 @@
 ## Get the data
 
-The embeddings (Gemini 1.5 Flash) for TCGA's Pathology Reports is available in this githup repository, at ```javascript
-tsv = await (await fetch('https://raw.githubusercontent.com/epiverse/tcgaReps/refs/heads/main/embeddings_9523.tsv')).text()
+The 9,523 embeddings (Gemini 1.5 Flash) for TCGA's Pathology Reports are available in this githup repository at
+
+```html
+https://raw.githubusercontent.com/epiverse/tcgaReps/refs/heads/main/embeddings_9523.tsv
+```
+
+for simplicity ...
+
+```javascript
+url = "https://raw.githubusercontent.com/epiverse/tcgaReps/refs/heads/main/embeddings_9523.tsv"
+```
+
+... reading embeddings from that location
+```javascript
+tsv = await (await fetch(url)).text()
 ```
