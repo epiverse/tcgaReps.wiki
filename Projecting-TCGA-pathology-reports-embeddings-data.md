@@ -34,6 +34,19 @@ vec = cli.tsv2vec(tsv)
 The metadata is a simple 4 column table with the row number, cancer_type, patient, and full cancer_name. That file is conveniently kept and maintained as a [gist](https://gist.github.com): https://gist.githubusercontent.com/jonasalmeida/83ebc7506bf52f60d50384f028715b47/raw/14bf85d905403a7ce37cfc5554218ce1eaa37f7d/cancer_type_name_meta.tsv . If additional metadata is needed, it would just have to be packed as additional columns in this table, or be provided as additional metadata tables to the projector [configuration JSON file](https://projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/315b6b2b9ab6072e4b2d34eec4e80a73/raw/d462c177efbb6c5a46fe681882c7bae8a8c52caf/embeddings_9523).
 
 ## Projecting
-The tensorflow projector is an interactive application at https://projector.tensorflow.org and provides basic dimensionality reduction via PCA, TSNE, and UMAP. The configuration of a projection is performed by keeping the specification of sources listed appropriately
-
-/?config=https://gist.githubusercontent.com/jonasalmeida/d8bc4ffb60ce46ca4a6e49aa05a863e7/raw/67ce406f93f466e96e823f013bcea0727fd6d3ab/embeddings_9523.json
+The tensorflow projector is an interactive application at https://projector.tensorflow.org and provides basic dimensionality reduction via PCA, TSNE, and UMAP. The configuration of a projection is performed by keeping the specification of sources listed appropriately and hosted as a JSON file, as in 
+```javascript{
+  "embeddings": [
+    {
+      "tensorName": "tcgaPathEmbeddings_9523",
+      "tensorShape": [
+        9523,
+        768
+      ],
+      "tensorPath": "https://raw.githubusercontent.com/epiverse/tcgaReps/refs/heads/main/embeddings_9523.tsv",
+      "metadataPath": "https://gist.githubusercontent.com/jonasalmeida/83ebc7506bf52f60d50384f028715b47/raw/14bf85d905403a7ce37cfc5554218ce1eaa37f7d/cancer_type_name_meta.tsv"
+    }
+  ]
+}
+```
+/?config = https://gist.githubusercontent.com/jonasalmeida/d8bc4ffb60ce46ca4a6e49aa05a863e7/raw/67ce406f93f466e96e823f013bcea0727fd6d3ab/embeddings_9523.json
