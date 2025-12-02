@@ -54,7 +54,7 @@ the projection composition ...
 
 > https://projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/d8bc4ffb60ce46ca4a6e49aa05a863e7/raw/67ce406f93f466e96e823f013bcea0727fd6d3ab/embeddings_9523.json
 
-... can now be used to distribute the config of this projection of TCGA Pathology reports. For convenience, this was mapped to a URL shortener , https://bit.ly/tcgaReps and a QR code: 
-
-<img src="https://epiverse.github.io/cli/bit.ly_tcgaReps.png" width=256 height=256>
-
+... can now be used to distribute the config of this projection of TCGA Pathology reports. For convenience, this was mapped to a URL shortener , https://bit.ly/48z9RoN, which directs you to 
+```javascript
+https://projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/315b6b2b9ab6072e4b2d34eec4e80a73/raw/d462c177efbb6c5a46fe681882c7bae8a8c52caf/embeddings_9523 
+```
